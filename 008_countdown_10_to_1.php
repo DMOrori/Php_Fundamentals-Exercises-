@@ -1,2 +1,7 @@
 <?php
-include 'countdown_10_to_1.php';
+$i = 10;
+while ($i >= 1) {
+    echo $i . "<br>";
+    $i--;
+}
+?>

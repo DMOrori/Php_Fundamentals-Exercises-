@@ -1,2 +1,5 @@
 <?php
-include 'numbers_1_to_10.php';
+for ($i = 1; $i <= 10; $i++) {
+    echo $i . "<br>";
+}
+?>
