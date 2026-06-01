@@ -1,0 +1,56 @@
+Level 1: PHP Fundamentals (10 Questions)       
+1.	Write a PHP script that displays "Hello, World!" on a web page.
+2.	Create a PHP script that calculates and displays the sum of two numbers: 15 and 20
+3.	Write a program that checks if a given number (stored in a variable) is even or odd.
+4.	Create a script that displays numbers from 1 to 10 using a for loop.
+5.	Write a function that takes two parameters and returns their product.
+6.	Create a script that finds the largest of three numbers using conditional statements.
+7.	Write a program that converts a temperature from Celsius to Fahrenheit.
+8.	Create a script that counts from 10 down to 1 using a while loop.
+9.	Write a function that checks if a string contains the word "PHP".
+10.	Create a script that generates a random number between 1 and 100.
+Level 2: Arrays and String Manipulation (10 Questions)
+11.	Create an array of 5 programming languages and display them in an ordered list.
+12.	Write a script that finds the average of numbers in an array: [12, 45, 67, 89, 34].
+13.	Create a function that takes an array of numbers and returns the highest value.
+14.	Write a script that counts the number of vowels in a given string.
+15.	Create an associative array representing a book (title, author, year) and display its values.
+16.	Write a program that reverses a string without using strrev().
+17.	Create a script that removes duplicate values from an array.
+18.	Write a function that capitalizes the first letter of each word in a sentence.
+19.	Create a multidimensional array to store 3 student records and display them in a table.
+20.	Write a script that checks if a string is a palindrome.
+Level 3: Forms and User Input (10 Questions)
+21.	Create an HTML form with two number inputs and a PHP script that adds them.
+22.	Write a registration form (name, email, password) that displays submitted data.
+23.	Create a script that validates an email address submitted via a form.
+24.	Write a program that calculates the area of a rectangle based on form input.
+25.	Create a simple login form that checks if username is "admin" and password is "1234".
+26.	Write a script that accepts a file upload and displays the file name and size.
+27.	Create a dropdown menu with countries and display the selected country.
+
+28.	Write a script that processes checkbox selections (hobbies/interests).
+29.	Create a form with radio buttons for gender selection and display the choice.
+30.	Write a program that accepts user input and counts the number of words.
+Level 4: Sessions, Cookies, and Basic Security (10 Questions)
+31.	Create a page counter using sessions.
+32.	Write a script that sets a cookie with user's name and displays it on another page.
+33.	Create a simple shopping cart using sessions to add/remove items.
+34.	Write a login system that sets a session variable upon successful authentication.
+35.	Create a "Remember Me" functionality using cookies.
+36.	Write a script that prevents XSS attacks by sanitizing user input.
+37.	Create a page that only accessible if a session variable is set.
+38.	Write a script that stores user preferences (theme: light/dark) in a cookie.
+39.	Create a simple CSRF token implementation for a form.
+40.	Write a program that securely stores and verifies a password using password hash ().
+Level 5: File Handling and Database Basics (10 Questions)
+41.	Write a script that reads a text file and displays its contents.
+42.	Create a visitor counter that stores count in a text file.
+43.	Write a script that appends data to a log file with timestamp.
+44.	Create a simple contact form that saves submissions to a text file.
+45.	Write a PHP script that connects to a MySQL database (PDO).
+46.	Create a script that inserts a new user into a database table.
+47.	Write a program that retrieves and displays all records from a "products" table.
+48.	Create a script that updates a user's email in the database.
+49.	Write a program that deletes a record based on ID.
+50.	Create a simple search functionality that queries a database table.
